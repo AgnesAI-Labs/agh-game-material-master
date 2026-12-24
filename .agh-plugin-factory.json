@@ -1,8 +1,10 @@
 {
   "managedBy": "agh-plugin-factory",
-  "phase": "initializing",
   "packageName": "agh-game-material-master",
+  "version": "0.13.1",
   "canonicalId": "npm:dsh-game-material-master@0.13.1",
+  "originRepo": "universe-st/dsh-game-material-master",
   "sourceDigest": "sha256:f81983f89e1682e2c53fee5737911896842a270d3ef52e93b7382397f762d2c0",
-  "candidateDigest": "sha256:b6af3aa3db7cda7ea48b64682235858acef99c24f485de010766f9b46bfde96a"
+  "candidateDigest": "sha256:b6af3aa3db7cda7ea48b64682235858acef99c24f485de010766f9b46bfde96a",
+  "updatedAt": "2026-12-24T07:37:57.017Z"
 }

@@ -1,0 +1,54 @@
+{
+  "name": "agh-game-material-master",
+  "version": "0.13.1",
+  "description": "游戏素材大师（AGH 移植）：八方向图 / 图片 / 序列帧 / 骨骼动画 / 45° 地图 / 俯视地图 / 音乐 / 音效八个模块共用一个 game_material 工具面，含两套全本地地图编辑器与全部项目 / 任务控制面。",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "main": "index.mjs",
+  "files": [
+    "index.mjs",
+    "lib/",
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "agnes-plugin",
+    "game-assets",
+    "sprite-sheet",
+    "chroma-key",
+    "seedream",
+    "tilemap-editor",
+    "autotile",
+    "music-generation",
+    "sound-effects",
+    "isometric",
+    "map-editor"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0",
+    "node": ">=22.19.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools",
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Game Material Master",
+          "summary": "The full control plane of the upstream game-asset studio — eight modules, one game_material tool — with two fully local map editors.",
+          "description": "Ports the host half of the upstream game-asset studio: configuration, project and job stores, the 8-direction sprite pipeline (source, prompts, turn video, frames, chroma key, sheet composition), image jobs, sequence-frame jobs, rig jobs (parts, layout, bones, atlas), the isometric and top-down map editors (tileset import, painting, auto-tiling, generation, preview, export), music jobs (Scoremill composition and the remote music gateway) and sound-effect jobs. Every operation the upstream browser GUI performed is reachable through the single game_material tool (guide / intake / call / status / wait / review / approve / reviewMode / upload). External providers (Ark Seedream, MiniMax, ToAPIs, ComfyUI, Scoremill, Volcengine Seed-Audio) stay user-configured; without credentials the tool returns the provider's own blocker text instead of failing silently."
+        }
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ]
+  }
+}
